@@ -1,0 +1,17 @@
+# Виртуальное окружение
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Временные файлы и медиа
+.mp/
+Songs/*
+!Songs/.gitkeep
+
+# Конфиденциальные данные
+config.json
+.env
+
+# Системные файлы
+.DS_Store

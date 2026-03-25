@@ -1,0 +1,359 @@
+1774346313047	geckodriver	INFO	Listening on 127.0.0.1:63054
+1774346313657	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+1774346424202	geckodriver	INFO	Listening on 127.0.0.1:63180
+1774346425205	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774346425508	Marionette	INFO	Marionette enabled
+2026-03-24 10:00:25.558 Firefox GPU Helper[19839:5082390] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 10:00:25.614 Firefox GPU Helper[19839:5082390] Error received in message reply handler: Connection invalid
+2026-03-24 10:00:25.614 Firefox GPU Helper[19839:5082407] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774346425618	Marionette	INFO	Listening on port 63191
+1774346425682	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 4448: TypeError: can't access property "closedGroups", winData is undefined
+1774347420667	Marionette	INFO	Stopped listening on port 63191
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774347766244	geckodriver	INFO	Listening on 127.0.0.1:64553
+1774347767253	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774347767466	Marionette	INFO	Marionette enabled
+2026-03-24 10:22:47.513 Firefox GPU Helper[20187:5096599] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 10:22:47.561 Firefox GPU Helper[20187:5096614] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 10:22:47.561 Firefox GPU Helper[20187:5096599] Error received in message reply handler: Connection invalid
+1774347767577	Marionette	INFO	Listening on port 64564
+1774347767680	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774348409840	Marionette	INFO	Stopped listening on port 64564
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774348416377	geckodriver	INFO	Listening on 127.0.0.1:64913
+1774348417389	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774348417629	Marionette	INFO	Marionette enabled
+2026-03-24 10:33:37.674 Firefox GPU Helper[20296:5103060] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 10:33:37.730 Firefox GPU Helper[20296:5103060] Error received in message reply handler: Connection invalid
+2026-03-24 10:33:37.730 Firefox GPU Helper[20296:5103074] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774348417738	Marionette	INFO	Listening on port 64924
+1774348417840	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774351263037	Marionette	INFO	Stopped listening on port 64924
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774351269502	geckodriver	INFO	Listening on 127.0.0.1:49274
+1774351270515	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774351270748	Marionette	INFO	Marionette enabled
+2026-03-24 11:21:10.791 Firefox GPU Helper[20524:5273888] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 11:21:10.840 Firefox GPU Helper[20524:5273900] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 11:21:10.840 Firefox GPU Helper[20524:5273888] Error received in message reply handler: Connection invalid
+1774351270854	Marionette	INFO	Listening on port 49285
+1774351270958	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774352513292	geckodriver	INFO	Listening on 127.0.0.1:50186
+1774352514296	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+1774352526194	Marionette	INFO	Stopped listening on port 49285
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774352537530	geckodriver	INFO	Listening on 127.0.0.1:50218
+1774352538542	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774352538756	Marionette	INFO	Marionette enabled
+2026-03-24 11:42:18.805 Firefox GPU Helper[20682:5288366] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 11:42:18.859 Firefox GPU Helper[20682:5288380] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 11:42:18.859 Firefox GPU Helper[20682:5288366] Error received in message reply handler: Connection invalid
+1774352538868	Marionette	INFO	Listening on port 50229
+1774352538971	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774356237218	Marionette	INFO	Stopped listening on port 50229
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774356243624	geckodriver	INFO	Listening on 127.0.0.1:51412
+1774356244628	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774356244855	Marionette	INFO	Marionette enabled
+2026-03-24 12:44:04.899 Firefox GPU Helper[20983:5496581] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 12:44:04.948 Firefox GPU Helper[20983:5496596] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 12:44:04.948 Firefox GPU Helper[20983:5496581] Error received in message reply handler: Connection invalid
+1774356244965	Marionette	INFO	Listening on port 51423
+1774356245067	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774356450306	Marionette	INFO	Stopped listening on port 51423
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774356456319	geckodriver	INFO	Listening on 127.0.0.1:51550
+1774356457330	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774356457560	Marionette	INFO	Marionette enabled
+2026-03-24 12:47:37.608 Firefox GPU Helper[21049:5499685] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 12:47:37.647 Firefox GPU Helper[21049:5499697] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 12:47:37.647 Firefox GPU Helper[21049:5499685] Error received in message reply handler: Connection invalid
+1774356457671	Marionette	INFO	Listening on port 51561
+1774356457773	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774356502447	Marionette	INFO	Stopped listening on port 51561
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774356608011	geckodriver	INFO	Listening on 127.0.0.1:51651
+1774356609023	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774356609243	Marionette	INFO	Marionette enabled
+2026-03-24 12:50:09.285 Firefox GPU Helper[21099:5502194] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 12:50:09.323 Firefox GPU Helper[21099:5502209] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 12:50:09.323 Firefox GPU Helper[21099:5502194] Error received in message reply handler: Connection invalid
+1774356609350	Marionette	INFO	Listening on port 51662
+1774356609452	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774356753203	Marionette	INFO	Stopped listening on port 51662
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774356769514	geckodriver	INFO	Listening on 127.0.0.1:51751
+1774356770526	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774356770726	Marionette	INFO	Marionette enabled
+2026-03-24 12:52:50.770 Firefox GPU Helper[21158:5504547] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 12:52:50.810 Firefox GPU Helper[21158:5504547] Error received in message reply handler: Connection invalid
+2026-03-24 12:52:50.810 Firefox GPU Helper[21158:5504559] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774356770835	Marionette	INFO	Listening on port 51768
+1774356770846	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774356999811	Marionette	INFO	Stopped listening on port 51768
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774357659652	geckodriver	INFO	Listening on 127.0.0.1:52144
+1774357660660	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774357660872	Marionette	INFO	Marionette enabled
+2026-03-24 13:07:40.921 Firefox GPU Helper[21241:5513080] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:07:40.972 Firefox GPU Helper[21241:5513092] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:07:40.972 Firefox GPU Helper[21241:5513080] Error received in message reply handler: Connection invalid
+1774357660987	Marionette	INFO	Listening on port 52155
+1774357661093	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774357691965	Marionette	INFO	Stopped listening on port 52155
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774357896543	geckodriver	INFO	Listening on 127.0.0.1:52281
+1774357897550	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774357897738	Marionette	INFO	Marionette enabled
+2026-03-24 13:11:37.782 Firefox GPU Helper[21295:5516161] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:11:37.819 Firefox GPU Helper[21295:5516175] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:11:37.819 Firefox GPU Helper[21295:5516161] Error received in message reply handler: Connection invalid
+1774357897843	Marionette	INFO	Listening on port 52292
+1774357897942	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774357938706	Marionette	INFO	Stopped listening on port 52292
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774357968205	geckodriver	INFO	Listening on 127.0.0.1:52334
+1774357969214	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774357969404	Marionette	INFO	Marionette enabled
+2026-03-24 13:12:49.452 Firefox GPU Helper[21344:5517717] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:12:49.490 Firefox GPU Helper[21344:5517731] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:12:49.490 Firefox GPU Helper[21344:5517717] Error received in message reply handler: Connection invalid
+1774357969515	Marionette	INFO	Listening on port 52345
+1774357969595	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774358533538	Marionette	INFO	Stopped listening on port 52345
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774358538120	geckodriver	INFO	Listening on 127.0.0.1:52719
+1774358539124	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774358539355	Marionette	INFO	Marionette enabled
+2026-03-24 13:22:19.400 Firefox GPU Helper[21432:5524531] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:22:19.451 Firefox GPU Helper[21432:5524544] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:22:19.451 Firefox GPU Helper[21432:5524531] Error received in message reply handler: Connection invalid
+1774358539461	Marionette	INFO	Listening on port 52730
+1774358539559	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774358601050	Marionette	INFO	Stopped listening on port 52730
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774358683333	geckodriver	INFO	Listening on 127.0.0.1:52848
+1774358684347	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774358684573	Marionette	INFO	Marionette enabled
+2026-03-24 13:24:44.621 Firefox GPU Helper[21487:5526889] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:24:44.659 Firefox GPU Helper[21487:5526901] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:24:44.659 Firefox GPU Helper[21487:5526889] Error received in message reply handler: Connection invalid
+1774358684686	Marionette	INFO	Listening on port 52860
+1774358684785	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 4448: TypeError: can't access property "closedGroups", winData is undefined
+1774358759581	Marionette	INFO	Stopped listening on port 52860
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774358771405	geckodriver	INFO	Listening on 127.0.0.1:52962
+1774358772424	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774358772623	Marionette	INFO	Marionette enabled
+2026-03-24 13:26:12.671 Firefox GPU Helper[21553:5528634] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:26:12.709 Firefox GPU Helper[21553:5528648] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-03-24 13:26:12.709 Firefox GPU Helper[21553:5528634] Error received in message reply handler: Connection invalid
+1774358772730	Marionette	INFO	Listening on port 52973
+1774358772836	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774358825278	Marionette	INFO	Stopped listening on port 52973
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774359132061	geckodriver	INFO	Listening on 127.0.0.1:53156
+1774359133072	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774359133299	Marionette	INFO	Marionette enabled
+2026-03-24 13:32:13.347 Firefox GPU Helper[21630:5533715] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:32:13.388 Firefox GPU Helper[21630:5533715] Error received in message reply handler: Connection invalid
+2026-03-24 13:32:13.388 Firefox GPU Helper[21630:5533729] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774359133412	Marionette	INFO	Listening on port 53167
+1774359133514	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 4448: TypeError: can't access property "closedGroups", winData is undefined
+1774359185999	Marionette	INFO	Stopped listening on port 53167
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774359772828	geckodriver	INFO	Listening on 127.0.0.1:53508
+1774359773839	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774359774068	Marionette	INFO	Marionette enabled
+2026-03-24 13:42:54.114 Firefox GPU Helper[21734:5540463] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:42:54.161 Firefox GPU Helper[21734:5540463] Error received in message reply handler: Connection invalid
+2026-03-24 13:42:54.161 Firefox GPU Helper[21734:5540475] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774359774175	Marionette	INFO	Listening on port 53519
+1774359774274	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774359992885	Marionette	INFO	Stopped listening on port 53519
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+1774360000998	geckodriver	INFO	Listening on 127.0.0.1:53645
+1774360002005	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774360002235	Marionette	INFO	Marionette enabled
+2026-03-24 13:46:42.280 Firefox GPU Helper[21847:5543635] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 13:46:42.328 Firefox GPU Helper[21847:5543635] Error received in message reply handler: Connection invalid
+2026-03-24 13:46:42.328 Firefox GPU Helper[21847:5543649] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774360002346	Marionette	INFO	Listening on port 53656
+1774360002445	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1774361212648	Marionette	INFO	Stopped listening on port 53656
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1128: Error: Connection is not open.
+1774361795332	geckodriver	INFO	Listening on 127.0.0.1:54863
+1774361796343	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... " "/Users/nikolaiiaroshenko/Library/Application Support/Firefox/Profiles/isikosx5.default-release" "-foreground" "-no-remote"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1774361796597	Marionette	INFO	Marionette enabled
+2026-03-24 14:16:36.645 Firefox GPU Helper[22093:5593327] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-03-24 14:16:36.703 Firefox GPU Helper[22093:5593327] Error received in message reply handler: Connection invalid
+2026-03-24 14:16:36.703 Firefox GPU Helper[22093:5593339] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1774361796714	Marionette	INFO	Listening on port 54874
+1774361796806	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 3024: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 3024 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 6117: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval, line 6117: unreachable code after return statement
+1774361846714	Marionette	INFO	Stopped listening on port 54874
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module, line 4141: Script terminated by timeout at:
+ktV@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:4141:189
+_.FW@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:4143:60
+_.f.refreshGridLayoutNew@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:30260:32
+_.f.refreshGridLayout@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:30264:340
+_.f.dataChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:30246:234
+JZ0@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:1854:121
+vHu@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:1837:220
+Gy4</E.prototype._propertiesChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7796:126
+ZP$</q.prototype._propertiesChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12361:311
+sYZ</q.prototype._flushProperties@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7719:200
+Gy4</E.prototype._invalidateProperties@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7788:69
+sYZ</q.prototype._definePropertyAccessor/<.set<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7709:71
+yI0@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:3930:1
+flushRenderStamperComponentBindings_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12619:212
+stampDomArray_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12610:281
+rendererStamperApplyChangeRecord_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12602:14
+rendererStamperObserver_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12599:149
+JZ0@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:1854:121
+vHu@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:1837:220
+Gy4</E.prototype._propertiesChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7796:126
+ZP$</q.prototype._propertiesChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12361:311
+sYZ</q.prototype._flushProperties@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7719:200
+ec$.prototype.getExtraMethodsToForward/z</<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:12480:514
+e4O/E[q]@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:3737:310
+Gy4</E.prototype.__enableOrFlushClients@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7791:190
+Gy4</E.prototype._flushClients@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7790:67
+Gy4</E.prototype._propertiesChanged@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7796:69
+sYZ</q.prototype._flushProperties@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7719:200
+Gy4</E.prototype._invalidateProperties@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7788:69
+sYZ</q.prototype._definePropertyAccessor/<.set<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:7709:71
+_.f.loadPage_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33011:42
+loadPage@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:30944:6
+b@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33079:300
+_.f.performDataUpdate@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33080:83
+n/<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33071:383
+GJO@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:25768:18
+n@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33071:366
+_.f.updatePageData/<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33073:56
+_.UW@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:6205:292
+_.f.updatePageData@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:33071:294
+S0.prototype.onYtPageDataFetched@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:28430:295
+Sz/<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:3541:54
+_.f.dispatchEvent@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14067:64
+_.f.fireEvent@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14065:103
+t2.prototype.publishPageData@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14047:47
+$9$@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14048:264
+nCh@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14056:291
+_.d94@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:14054:374
+_.f.loadData/<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:28440:356
+sNF/n.child</n.JSC$8814_onFulfilled<@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:6231:81
+BNs@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:6242:49
+Ldi@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:6241:170
+_.UW.prototype.executeCallbacks_@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:6240:71
+RI1@https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.mIgJPSmR42c.es5.O/am=AAAACABAgA/d=1/br=1/rs=AGKMywHKy_6CDIATB389aI8omFDPX7xOMw/m=kevlar_base_module,kevlar_main_module:1034:52
+
+JavaScript warning: https://www.google.com/js/th/-i-oUoWtyA8QK5rROS75TlMhepI2Jm9XoYFh4PVqK3I.js line 2 > eval line 6117 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: https://www.youtube.com/?channel_creation_token=GjmqucG9ATMKMWh0dHBzOi8vc3R1ZGlvLnlvdXR1YmUuY29tL2NoYW5uZWwvVUMvdmlkZW9zP2Q9dWRoAQ%3D%3D, line 12: TypeError: can't access dead object
+JavaScript error: https://www.youtube.com/?channel_creation_token=GjmqucG9ATMKMWh0dHBzOi8vc3R1ZGlvLnlvdXR1YmUuY29tL2NoYW5uZWwvVUMvdmlkZW9zP2Q9dWRoAQ%3D%3D, line 12: TypeError: can't access dead object
+JavaScript error: https://www.youtube.com/?channel_creation_token=GjmqucG9ATMKMWh0dHBzOi8vc3R1ZGlvLnlvdXR1YmUuY29tL2NoYW5uZWwvVUMvdmlkZW9zP2Q9dWRoAQ%3D%3D, line 12: TypeError: can't access dead object
+JavaScript error: https://www.youtube.com/?channel_creation_token=GjmqucG9ATMKMWh0dHBzOi8vc3R1ZGlvLnlvdXR1YmUuY29tL2NoYW5uZWwvVUMvdmlkZW9zP2Q9dWRoAQ%3D%3D, line 12: TypeError: can't access dead object
+console.error: Translations: "Failed to run language detection." (new AbortError("Actor 'Translations' destroyed before query 'Translations:GetDocumentElementLang' was resolved", (void 0), 570))
